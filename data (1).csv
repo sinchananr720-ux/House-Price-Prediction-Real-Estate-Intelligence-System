@@ -1,0 +1,75 @@
+listing_type,project_or_area,property_type,bhk,area_sqft,furnishing,maintenance,sale_price,monthly_rent,source,date
+rent,Sunvak Pride,Apartment,2,1000,Semi,4000,,35000,NoBroker,2026-11-27
+rent,Basavanagudi (near Banashankari 1st Stage),Independent House,2,1100,Semi,0,,25000,NoBroker,2026-11-27
+rent,Ramaleela Apartments,Apartment,2,1200,Semi,3000,,45000,NoBroker,2026-11-27
+rent,Tyagaraja Nagar,Independent House,2,1000,Semi,0,,13000,NoBroker,2026-11-27
+rent,Sukhi Bhavana Govindappa Rd,Apartment,2,700,Unfurnished,300,,26000,NoBroker,2026-11-27
+rent,Gandhi Bazaar,Independent House,2,1000,Semi,0,,26000,NoBroker,2026-11-27
+rent,Thyagaraja Nagar 6th Main,Independent House,2,750,Unfurnished,600,,15000,NoBroker,2026-11-27
+rent,Sri Sai Residency HB Samaja Rd,Apartment,2,1187,Full,2000,,45000,NoBroker,2026-11-27
+rent,Balaji Road Thyagarajnagar,Independent House,2,1100,Semi,0,,20000,NoBroker,2026-11-27
+rent,Reservoir Street,Independent House,2,790,Semi,0,,28500,NoBroker,2026-11-27
+rent,Mallige Apartments (Bull Temple),Apartment,2,1050,Semi,1250,,40000,NoBroker,2026-11-27
+rent,Thyagaraj Nagar 1st Block,Independent House,2,600,Semi,0,,14000,NoBroker,2026-11-27
+rent,KR Road,Independent House,2,700,Semi,0,,23000,NoBroker,2026-11-27
+rent,VV Puram Middle School Rd,Independent House,2,1000,Semi,0,,45000,NoBroker,2026-11-27
+rent,CT Road Bovi Colony,Independent House,2,800,Semi,0,,10000,NoBroker,2026-11-27
+rent,Nagasandra Circle,Independent House,2,900,Unfurnished,0,,15000,NoBroker,2026-11-27
+rent,NR Colony Bosco Buildings,Independent House,2,1500,Semi,0,,24000,NoBroker,2026-11-27
+rent,Thyagaraja Nagar 3rd Block,Standalone Building,2,1000,Unfurnished,0,,23000,NoBroker,2026-11-27
+rent,Tata Silk Farm,Independent House,2,1020,Semi,0,,40000,NoBroker,2026-11-27
+sale,Yadiyur,Apartment,,1710,,,6360000,,Square Yards (registered),2025-09-24
+sale,Yadiyur,Apartment,,1200,,,6500000,,Square Yards (registered),2025-09-16
+sale,Kumar Paradise,Apartment,,1750,,,17000000,,Square Yards (registered),2025-09-11
+sale,Yadiyur,Apartment,,250,,,2950000,,Square Yards (registered),2025-09-06
+sale,Kanaka Sadana,Apartment,,850,,,7900000,,Square Yards (registered),2025-08-13
+sale,Geetanjali Residency,Apartment,,1402,,,10000000,,Square Yards (registered),2025-07-30
+sale,Chhogji's Enclave,Apartment,,1074,,,7237000,,Square Yards (registered),2025-07-21
+sale,Yadiyur,Apartment,,1050,,,10000000,,Square Yards (registered),2025-07-18
+sale,SVG Manhattan,Apartment,,2668,,,22000000,,Square Yards (registered),2025-07-10
+sale,Yes Kay Ornate,Apartment,,1525,,,10000000,,Square Yards (registered),2025-07-07
+sale,IHFD Apartment,Apartment,,1392,,,15600000,,Square Yards (registered),2025-07-05
+sale,Yadiyur,Apartment,,1385,,,11500000,,Square Yards (registered),2025-07-04
+rent,Thyagarajnagar SVCK School,Independent House,1,500,Semi,0,,12000,NoBroker,2026-11-27
+rent,VV Puram Market Road,Standalone Building,1,600,Semi,0,,12000,NoBroker,2026-11-27
+rent,NR Colony 9th Cross,Independent House,1,600,Semi,700,,19000,NoBroker,2026-11-27
+rent,CT Road Bovi Colony,Standalone Building,1,500,Semi,0,,5500,NoBroker,2026-11-27
+rent,Thyagaraja Nagar (Dodda Anjaneya),Independent House,1,400,Unfurnished,0,,8000,NoBroker,2026-11-27
+rent,6th Main Rd (Dattatreya Temple),Independent House,1,500,Unfurnished,0,,10500,NoBroker,2026-11-27
+rent,Rajarajeshwari Nilaya 2nd Main,Standalone Building,1,600,Semi,0,,15000,NoBroker,2026-11-27
+rent,Thyagaraja Nagar (Shanimahatma),Independent House,1,650,Semi,0,,8000,NoBroker,2026-11-27
+rent,Thyagaraja Nagar (Chaitanya Clinic),Independent House,1,900,Semi,0,,25000,NoBroker,2026-11-27
+rent,Mallikarjuna Temple St,Independent House,1,550,Semi,0,,10000,NoBroker,2026-11-27
+rent,Thyagaraja Nagar 3rd Cross,Independent House,1,500,Unfurnished,0,,8000,NoBroker,2026-11-27
+rent,NR Colony (APS College),Independent House,1,500,Unfurnished,0,,14000,NoBroker,2026-11-27
+rent,Byrappa Block,Independent House,1,500,Unfurnished,0,,12500,NoBroker,2026-11-27
+rent,Thyagaraja Nagar (Dattatreya Temple),Independent House,1,500,Unfurnished,0,,8000,NoBroker,2026-11-27
+rent,Thyagaraja Nagar (SSM School),Standalone Building,1,450,Semi,0,,14000,NoBroker,2026-11-27
+rent,Thyagaraja Nagar 9th Cross,Independent House,1,400,Unfurnished,0,,10000,NoBroker,2026-11-27
+rent,Old Kanakapura Road,Independent House,1,700,Semi,0,,21000,NoBroker,2026-11-27
+rent,Parvathipuram KR Road,Standalone Building,1,500,Unfurnished,0,,12000,NoBroker,2026-11-27
+rent,Bull Temple Rd (BMS College),Independent House,1,800,Unfurnished,0,,22000,NoBroker,2026-11-27
+rent,Bull Temple Rd (Nandi Temple),Independent House,1,300,Unfurnished,0,,11000,NoBroker,2026-11-27
+rent,Thyagaraja Nagar SVCK Temple Rd,Standalone Building,3,1200,Semi,0,,32000,NoBroker,2026-11-27
+rent,Bull Temple Rd (Aurralis),Independent House,3,1500,Semi,0,,55000,NoBroker,2026-11-27
+rent,Pagadala Castle,Apartment,3,1150,Semi,5000,,50000,NoBroker,2026-11-27
+rent,Kaithgige Castle Vishweshwarapura,Apartment,3,1100,Unfurnished,3500,,46000,NoBroker,2026-11-27
+rent,NR Colony 5th Cross,Standalone Building,3,1900,Unfurnished,2000,,78000,NoBroker,2026-11-27
+rent,Reservoir Street Netkallappa Circle,Apartment,3,1600,Semi,6000,,75000,NoBroker,2026-11-27
+rent,Sri Kamadenu,Apartment,3,1500,Semi,0,,55000,NoBroker,2026-11-27
+rent,Millenia Grandeur,Apartment,3,2500,Semi,0,,70000,NoBroker,2026-11-27
+rent,Millenia Grandeur (Sona),Apartment,3,2392,Semi,0,,75000,NoBroker,2026-11-27
+rent,6th Main Rd (Dattatreya Temple),Independent House,3,1200,Unfurnished,0,,27000,NoBroker,2026-11-27
+rent,Gandhi Bazaar Gundappa Rd,Independent House,3,1200,Semi,0,,38000,NoBroker,2026-11-27
+rent,Thyagaraja Nagar 4th Main,Independent House,3,1300,Unfurnished,0,,45000,NoBroker,2026-11-27
+rent,Symbiosis Padaki Gandhi Bazaar,Apartment,3,1500,Full,0,,62000,NoBroker,2026-11-27
+rent,NR Colony 1st Main,Independent House,3,1500,Semi,0,,50000,NoBroker,2026-11-27
+rent,Bull Temple Rd (BMS College),Independent House,3,1500,Unfurnished,0,,50000,NoBroker,2026-11-27
+rent,PC Jain Vishweshwarapura,Apartment,3,1150,Full,4000,,51000,NoBroker,2026-11-27
+rent,Sajjan Rao Road,Independent House,3,1700,Full,0,,45000,NoBroker,2026-11-27
+rent,Thyagaraja Nagar (Plegamma),Independent House,3,1200,Semi,0,,27000,NoBroker,2026-11-27
+rent,Evantha Kaustubha,Apartment,3,1911,Semi,0,,110000,NoBroker,2026-11-27
+rent,Srinikethan Tata Silk Farm,Apartment,3,1310,Semi,0,,50000,NoBroker,2026-11-27
+rent,DS Pride Tata Silk Farm,Apartment,3,1300,Unfurnished,2500,,40000,NoBroker,2026-11-27
+rent,Anand Comforts Tata Silk Farm,Apartment,3,1600,Semi,0,,45000,NoBroker,2026-11-27
+rent,Standalone opp Shekhar Hospital,Standalone Building,3,1500,Full,0,,40000,NoBroker,2026-11-27
